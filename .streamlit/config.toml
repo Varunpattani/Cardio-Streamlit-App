@@ -1,0 +1,18 @@
+[theme]
+primaryColor = "#00D9FF"  # Bright cyan/teal for medical theme
+backgroundColor = "#0E1117"  # Deep dark background
+secondaryBackgroundColor = "#1E2530"  # Slightly lighter for cards
+textColor = "#FAFAFA"  # Crisp white text
+font = "sans serif"
+
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = true
+
+
+[client]
+showSidebarNavigation = false
+
+[browser]
+gatherUsageStats = false
